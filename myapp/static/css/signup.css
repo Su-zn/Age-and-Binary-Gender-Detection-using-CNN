@@ -1,0 +1,101 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #89CFF0;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.form {
+    width: 320px; /* Medium size */
+    margin: auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.form p.title {
+    font-size: 24px;
+    color: royalblue;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.form p.message {
+    font-size: 14px;
+    color: rgba(88, 87, 87, 0.822);
+    margin-bottom: 20px;
+}
+
+.form .flex {
+    display: flex;
+    gap: 6px;
+}
+
+.form label {
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.form label .input {
+    width: 100%;
+    padding: 10px;
+    outline: 0;
+    border: 1px solid rgba(105, 105, 105, 0.397);
+    border-radius: 5px;
+    font-size: 14px; /* Smaller font size */
+}
+
+.form label .input + span {
+    position: absolute;
+    left: 10px;
+    top: 8px;
+    color: grey;
+    font-size: 12px; /* Smaller font size for placeholder */
+    cursor: text;
+    transition: 0.3s ease;
+}
+
+.form label .input:placeholder-shown + span {
+    top: 8px;
+    font-size: 12px; /* Smaller font size for placeholder */
+}
+
+.form label .input:focus + span,
+.form label .input:valid + span {
+    top: -12px;
+    font-size: 10px; /* Even smaller font size */
+    font-weight: 600;
+    color: green;
+}
+
+.form .submit {
+    border: none;
+    outline: none;
+    background-color: royalblue;
+    padding: 10px;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form .submit:hover {
+    background-color: rgb(56, 90, 194);
+}
+
+@keyframes pulse {
+    from {
+        transform: scale(0.9);
+        opacity: 1;
+    }
+
+    to {
+        transform: scale(1.8);
+        opacity: 0;
+    }
+}

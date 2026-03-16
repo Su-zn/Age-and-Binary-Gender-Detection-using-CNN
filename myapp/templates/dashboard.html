@@ -1,0 +1,291 @@
+{% load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Age and Gender Prediction{% endblock %}</title>
+    <link rel="stylesheet" href="{%static 'css/base.css' %}">
+    <link rel='stylesheet' href='{%static 'css/recognition.css' %}'>
+    <link rel='stylesheet' href='{% static 'css/contact.css' %}'>
+
+    {% comment %} <link rel='stylesheet' href='{% static 'result.css' %}'> {% endcomment %}
+    
+    <style>
+        .messages {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            z-index: 1000;
+        }
+        .message {
+            background: #f0f0f0;
+            padding: 10px;
+            border: 1px solid #ccc;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .message.success {
+            border-color: green;
+        }
+        .message.error {
+            border-color: red;
+        }
+    </style>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const messages = document.querySelectorAll('.message');
+        messages.forEach(function(message) {
+            setTimeout(function() {
+                message.style.display = 'none';
+            }, 5000); // Hide message after 5 seconds
+        });
+    });
+</script>
+   
+</head>
+<body>
+<div class="messages">
+        {% if messages %}
+            {% for message in messages %}
+                <div class="message {{ message.tags }}">{{ message }}</div>
+            {% endfor %}
+        {% endif %}
+    </div>
+    <header>
+        <nav class="navbar">
+    </section>
+    </a>
+            <div class="container">
+                <a href="{% url 'dashboard' %}" class="logo"><h0>Age & Gender<h0><a>
+                 
+    <style>
+    .modelViewPort {
+  /* The black circle background around the model*/
+  perspective: 1000px;
+  width: 5rem; /* Reduced size */
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+  overflow: hidden;
+}
+
+.eva {
+  --EVA-ROTATION-DURATION: 4s;
+  transform-style: preserve-3d;
+  animation: rotateRight var(--EVA-ROTATION-DURATION) linear infinite alternate;
+}
+
+.head {
+  position: relative;
+  width: 1.5rem; /* Reduced size */
+  height: 1rem; /* Reduced size */
+  border-radius: 48% 53% 45% 55% / 79% 79% 20% 22%;
+  background: linear-gradient(to right, white 45%, gray);
+}
+
+.eyeChamber {
+  width: 1.125rem; /* Reduced size */
+  height: 0.6875rem; /* Reduced size */
+  position: relative;
+  left: 50%;
+  top: 55%;
+  border-radius: 45% 53% 45% 48% / 62% 59% 35% 34%;
+  background-color: #0c203c;
+  box-shadow: 0px 0px 2px 2px white, inset 0px 0px 0px 2px black;
+  transform: translate(-50%, -50%);
+  animation: moveRight var(--EVA-ROTATION-DURATION) linear infinite alternate;
+}
+
+.eye {
+  width: 0.3rem; /* Reduced size */
+  height: 0.375rem; /* Reduced size */
+  position: absolute;
+  border-radius: 50%;
+}
+
+.eye:first-child {
+  left: 3px; /* Reduced size */
+  top: 50%;
+  background: repeating-linear-gradient(
+    65deg,
+    #9bdaeb 0px,
+    #9bdaeb 1px,
+    white 2px
+  );
+  box-shadow: inset 0px 0px 5px #04b8d5, 0px 0px 15px 1px #0bdaeb;
+  transform: translate(0, -50%) rotate(-65deg);
+}
+
+.eye:nth-child(2) {
+  right: 3px; /* Reduced size */
+  top: 50%;
+  background: repeating-linear-gradient(
+    -65deg,
+    #9bdaeb 0px,
+    #9bdaeb 1px,
+    white 2px
+  );
+  box-shadow: inset 0px 0px 5px #04b8d5, 0px 0px 15px 1px #0bdaeb;
+  transform: translate(0, -50%) rotate(65deg);
+}
+
+.body {
+  width: 1.5rem; /* Reduced size */
+  height: 2rem; /* Reduced size */
+  position: relative;
+  margin-block-start: 0.0625rem; /* Reduced size */
+  border-radius: 47% 53% 45% 55% / 12% 9% 90% 88%;
+  background: linear-gradient(to right, white 35%, gray);
+}
+
+.hand {
+  position: absolute;
+  left: -0.375rem; /* Reduced size */
+  top: 0.1875rem; /* Reduced size */
+  width: 0.5rem; /* Reduced size */
+  height: 1.375rem; /* Reduced size */
+  border-radius: 40%;
+  background: linear-gradient(to left, white 15%, gray);
+  box-shadow: 5px 0px 5px rgba(0, 0, 0, 0.25);
+  transform: rotateY(55deg) rotateZ(10deg);
+}
+
+.hand:first-child {
+  animation: compensateRotation var(--EVA-ROTATION-DURATION) linear infinite alternate;
+}
+
+.hand:nth-child(2) {
+  left: 92%;
+  background: linear-gradient(to right, white 15%, gray);
+  transform: rotateY(55deg) rotateZ(-10deg);
+  animation: compensateRotationRight var(--EVA-ROTATION-DURATION) linear infinite altern
+
+    </style>
+                <ul class="nav-links">
+                    <li><a href="{%url 'dashboard' %}">Home</a></li>
+                    <li><a href="{% url 'signup' %}" type="button" class="btn btn-outline">Sign Up</a></li>
+                    <li><a href="{% url 'login' %}" type="button" class="btn btn-primary">Login</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+     <section id="contact" class="section">
+<main>
+        <div class="hero-section">
+            <div class="container">
+                <h1>Welcome to Age and Binary Gender Prediction</h1>
+                <p>Predict age and gender from photos with advanced AI technology.</p>
+
+
+        </div>
+<div class="wrapper">
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="shadow"></div>
+    <div class="shadow"></div>
+    <div class="shadow"></div>
+</div>
+    </main>
+    </section>
+   <style>
+
+   .wrapper {
+  width: 200px;
+  height: 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.circle {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  border-radius: 50%;
+  background-color: #fff;
+  left: 15%;
+  transform-origin: 50%;
+  animation: circle7124 .5s alternate infinite ease;
+}
+
+@keyframes circle7124 {
+  0% {
+    top: 60px;
+    height: 5px;
+    border-radius: 50px 50px 25px 25px;
+    transform: scaleX(1.7);
+  }
+
+  40% {
+    height: 20px;
+    border-radius: 50%;
+    transform: scaleX(1);
+  }
+
+  100% {
+    top: 0%;
+  }
+}
+
+.circle:nth-child(2) {
+  left: 45%;
+  animation-delay: .2s;
+}
+
+.circle:nth-child(3) {
+  left: auto;
+  right: 15%;
+  animation-delay: .3s;
+}
+
+.shadow {
+  width: 20px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: rgba(0,0,0,0.9);
+  position: absolute;
+  top: 62px;
+  transform-origin: 50%;
+  z-index: -1;
+  left: 15%;
+  filter: blur(1px);
+  animation: shadow046 .5s alternate infinite ease;
+}
+
+@keyframes shadow046 {
+  0% {
+    transform: scaleX(1.5);
+  }
+
+  40% {
+    transform: scaleX(1);
+    opacity: .7;
+  }
+
+  100% {
+    transform: scaleX(.2);
+    opacity: .4;
+  }
+}
+
+.shadow:nth-child(4) {
+  left: 45%;
+  animation-delay: .2s
+}
+
+.shadow:nth-child(5) {
+  left: auto;
+  right: 15%;
+  animation-delay: .3s;
+}
+
+   </style>
+    {% include 'footer.html' %}
+</body>
+</html>

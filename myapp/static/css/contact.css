@@ -1,0 +1,49 @@
+.contact-form-alt {
+  max-width: 300px; /* Reduced max-width for a smaller form */
+  margin: 0 auto;
+  padding: 1.2rem;
+  background-color: whitesmoke;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1rem; /* Added margin for spacing */
+}
+
+.contact-form-alt label {
+  display: block;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: #333; /* Darkened label color for better contrast */
+}
+
+.contact-form-alt input[type="text"],
+.contact-form-alt input[type="email"],
+.contact-form-alt textarea {
+  width: calc(100% - 2.4rem); /* Adjusted width to account for padding */
+  padding: 0.8rem;
+  margin-bottom: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 0.3rem;
+  font-size: 1rem;
+}
+
+.contact-form-alt textarea {
+  resize: vertical;
+  min-height: 30px; /* Reduced minimum height for the textarea */
+}
+
+.contact-form-alt button {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  background-color: #191970;
+  border: none;
+  border-radius: 0.3rem;
+  color: #fff;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form-alt button:hover {
+  background-color: #0056b3;
+}

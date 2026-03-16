@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block body %}
+<section id="about" class="section">
+    <div class="container">
+        <h2>About Us</h2>
+        <p>We utilize cutting-edge machine learning algorithms to predict age and gender accurately from photos.</p>
+    </div>
+</section>
+
+<section id="research" class="section">
+    <div class="container">
+        <h2>Age and Gender Detection through CNN</h2>
+        <p>
+            Age and gender detection are essential components of many computer vision applications. Recent advances in deep learning, particularly Convolutional Neural Networks (CNNs), have significantly improved the accuracy and robustness of these predictions.
+        </p>
+        <p>
+            CNNs are a class of deep neural networks that have proven particularly effective in image recognition tasks. These networks automatically learn to identify spatial hierarchies of features from input images, which makes them ideal for tasks like age and gender prediction.
+        </p>
+        <p>
+            <strong>Research Findings:</strong>
+        </p>
+        <ul>
+            <li>
+                <em>Deep Learning for Age and Gender Classification</em>: A study by Levi and Hassner (2015) demonstrated the effectiveness of CNNs in age and gender classification. The authors used a shallow CNN architecture and achieved state-of-the-art results on the Adience benchmark for age and gender classification.
+            </li>
+            <li>
+                <em>VGG-Face Model</em>: Parkhi et al. (2015) developed the VGG-Face model, which is a deep CNN pre-trained on a large dataset of face images. Fine-tuning this model on age and gender datasets has shown substantial improvements in prediction accuracy.
+            </li>
+            <li>
+                <em>Residual Networks (ResNet)</em>: He et al. (2016) introduced Residual Networks, which have deeper architectures with shortcut connections that mitigate the vanishing gradient problem. Applying ResNet architectures to age and gender prediction tasks has further enhanced performance.
+            </li>
+        </ul>
+        <p>
+            These studies underscore the importance of deep learning and CNNs in accurately predicting age and gender. By leveraging these advanced techniques, we can provide reliable and efficient solutions for various applications, from social media to security systems.
+        </p>
+    </div>
+</section>
+{% endblock %}

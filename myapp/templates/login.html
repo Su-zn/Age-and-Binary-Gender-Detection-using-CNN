@@ -1,0 +1,13 @@
+{%load static%}
+<link rel="stylesheet" href="{% static 'css/login.css' %}">
+<div class="container">
+  <div class="heading">Login</div>
+  <form class="form" method="POST" action="{%url 'login'%}">
+    {%csrf_token%}
+    <input required="" class="input" type="username" name="username" id="username" placeholder="username">
+    <input required="" class="input" type="password" name="password" id="password" placeholder="Password">
+    <input class="login-button" type="submit" value="Login">
+    <p class="login">Don't have an account? <a href="{%url 'signup'%}">Signup</a> </p>
+    
+  </form>
+  

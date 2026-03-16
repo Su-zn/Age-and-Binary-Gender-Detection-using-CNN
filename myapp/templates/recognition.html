@@ -1,0 +1,14 @@
+{%extends 'base.html'%}
+{%block body%}
+<main>
+<section class="upload-section">
+            <h2>Upload Your Photo</h2>
+            <form method="POST" enctype="multipart/form-data" action="{% url 'detect' %}"">
+        {% csrf_token %}
+        <input type="file" name="image" required>
+        <button type="submit">Upload</button>
+    </form>
+    {% comment %} <a href="{% url 'live_camera' %}">Start Live Feed</a> {% endcomment %}
+</section>
+</main>
+{%endblock body%}

@@ -1,0 +1,29 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Detection Results</title>
+    <link rel="stylesheet" type="text/css" href="{% static 'css/result.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>Detection Results</h1>
+        {% if message %}
+            <p class="message">{{ message }}</p>
+        {% else %}
+            <div class="image-container">
+                <img src="{{ image_path }}" alt="Uploaded Image" id="uploadedImage">
+            </div>
+            <ul id="resultsList">
+                {% for result in results %}
+                    <li>Gender: {{ result.gender }}, Age: {{ result.age }}</li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+        <button id="uploadButton" data-url="{% url 'detect' %}">Upload Another Image</button>
+    </div>
+
+    <script src="{% static 'js/result.js' %}"></script>
+</body>
+</html>
